@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-02T13:52:12Z",
+  "generated_at": "2026-12-02T14:08:23Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -90,25 +90,25 @@
   ],
   "stats": {
     "beats_24h": 126,
-    "active_now": 1,
+    "active_now": 0,
     "last_beat_at": "2026-12-02T13:43:33Z",
     "energy": {
       "source": "cc",
       "scope": "workshop",
       "scope_note": "电表暂时只装在工作坊(泛音·Claude Code)一支，管家和外勤那几支的电还没接进来",
-      "day_start": "2026-12-01T14:00:00Z",
-      "tokens_today": 306099294,
-      "fresh_today": 6140898,
-      "input_today": 51300,
-      "output_today": 786639,
-      "cache_creation_today": 5302959,
-      "cache_read_today": 299958396,
-      "sessions_today": 20,
+      "day_start": "2026-12-02T14:00:00Z",
+      "tokens_today": 0,
+      "fresh_today": 0,
+      "input_today": 0,
+      "output_today": 0,
+      "cache_creation_today": 0,
+      "cache_read_today": 0,
+      "sessions_today": 0,
       "by_resident": [
         {
           "agent": "泛音",
           "emoji": "🎼",
-          "tokens": 308473574,
+          "tokens": 0,
           "provider": "claude"
         },
         {
@@ -130,31 +130,10 @@
           "provider": "openclaw"
         }
       ],
-      "whole_house_tokens": 308473574,
+      "whole_house_tokens": 0,
       "scope_note_v2": "细分到各屋：泛音（工作坊，含它派出去的子代理）+管家/情报/外勤已接表，其余几间还没接上；跨模型 token 只是吞吐量，不等价电费"
     },
-    "achievements_today": [
-      {
-        "icon": "❤️",
-        "label": "今日心跳",
-        "value": "126 下"
-      },
-      {
-        "icon": "🔧",
-        "label": "工作坊交付",
-        "value": "102 件活"
-      },
-      {
-        "icon": "🗄️",
-        "label": "记忆归档",
-        "value": "2 次"
-      },
-      {
-        "icon": "🌙",
-        "label": "凌晨还亮着灯",
-        "value": "5 次"
-      }
-    ],
+    "achievements_today": [],
     "trophies": null
   },
   "heartbeats": [
