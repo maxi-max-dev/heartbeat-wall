@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-03T13:55:12Z",
+  "generated_at": "2026-12-03T14:11:21Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -12,8 +12,8 @@
       "emoji": "🎼",
       "role": "总工程师",
       "category": "造物",
-      "last_beat_at": "2026-12-03T13:55:07Z",
-      "last_status": "running"
+      "last_beat_at": "2026-12-03T14:07:06Z",
+      "last_status": "done"
     },
     {
       "agent": "Jarvis",
@@ -89,26 +89,26 @@
     }
   ],
   "stats": {
-    "beats_24h": 54,
+    "beats_24h": 55,
     "active_now": 1,
-    "last_beat_at": "2026-12-03T13:55:07Z",
+    "last_beat_at": "2026-12-03T14:07:06Z",
     "energy": {
       "source": "cc",
       "scope": "workshop",
       "scope_note": "电表暂时只装在工作坊(泛音·Claude Code)一支，管家和外勤那几支的电还没接进来",
-      "day_start": "2026-12-02T14:00:00Z",
-      "tokens_today": 137558814,
-      "fresh_today": 2658899,
-      "input_today": 1448,
-      "output_today": 397990,
-      "cache_creation_today": 2259461,
-      "cache_read_today": 134899915,
-      "sessions_today": 11,
+      "day_start": "2026-12-03T14:00:00Z",
+      "tokens_today": 1909711,
+      "fresh_today": 18810,
+      "input_today": 30,
+      "output_today": 5610,
+      "cache_creation_today": 13170,
+      "cache_read_today": 1890901,
+      "sessions_today": 1,
       "by_resident": [
         {
           "agent": "泛音",
           "emoji": "🎼",
-          "tokens": 147522879,
+          "tokens": 1909711,
           "provider": "claude"
         },
         {
@@ -130,34 +130,37 @@
           "provider": "openclaw"
         }
       ],
-      "whole_house_tokens": 147522879,
+      "whole_house_tokens": 1909711,
       "scope_note_v2": "细分到各屋：泛音（工作坊，含它派出去的子代理）+管家/情报/外勤已接表，其余几间还没接上；跨模型 token 只是吞吐量，不等价电费"
     },
     "achievements_today": [
       {
         "icon": "❤️",
         "label": "今日心跳",
-        "value": "54 下"
+        "value": "1 下"
       },
       {
         "icon": "🔧",
         "label": "工作坊交付",
-        "value": "40 件活"
-      },
-      {
-        "icon": "🗄️",
-        "label": "记忆归档",
-        "value": "3 次"
+        "value": "1 件活"
       },
       {
         "icon": "🌙",
         "label": "凌晨还亮着灯",
-        "value": "2 次"
+        "value": "1 次"
       }
     ],
     "trophies": null
   },
   "heartbeats": [
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-03T14:07:06Z",
+      "duration_s": null,
+      "title": null
+    },
     {
       "agent": "泛音",
       "category": "造物",
