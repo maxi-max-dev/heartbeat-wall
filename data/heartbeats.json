@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-03T15:50:53Z",
+  "generated_at": "2026-12-03T16:09:30Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -12,7 +12,7 @@
       "emoji": "🎼",
       "role": "总工程师",
       "category": "造物",
-      "last_beat_at": "2026-12-03T14:23:00Z",
+      "last_beat_at": "2026-12-03T16:03:36Z",
       "last_status": "done"
     },
     {
@@ -89,26 +89,26 @@
     }
   ],
   "stats": {
-    "beats_24h": 56,
-    "active_now": 0,
-    "last_beat_at": "2026-12-03T14:23:00Z",
+    "beats_24h": 57,
+    "active_now": 1,
+    "last_beat_at": "2026-12-03T16:03:36Z",
     "energy": {
       "source": "cc",
       "scope": "workshop",
       "scope_note": "电表暂时只装在工作坊(泛音·Claude Code)一支，管家和外勤那几支的电还没接进来",
       "day_start": "2026-12-03T14:00:00Z",
-      "tokens_today": 2869971,
-      "fresh_today": 30215,
-      "input_today": 46,
-      "output_today": 8489,
-      "cache_creation_today": 21680,
-      "cache_read_today": 2839756,
-      "sessions_today": 1,
+      "tokens_today": 2944891,
+      "fresh_today": 66575,
+      "input_today": 48,
+      "output_today": 8493,
+      "cache_creation_today": 58034,
+      "cache_read_today": 2878316,
+      "sessions_today": 2,
       "by_resident": [
         {
           "agent": "泛音",
           "emoji": "🎼",
-          "tokens": 2869971,
+          "tokens": 2944891,
           "provider": "claude"
         },
         {
@@ -130,29 +130,45 @@
           "provider": "openclaw"
         }
       ],
-      "whole_house_tokens": 2869971,
+      "whole_house_tokens": 2944891,
       "scope_note_v2": "细分到各屋：泛音（工作坊，含它派出去的子代理）+管家/情报/外勤已接表，其余几间还没接上；跨模型 token 只是吞吐量，不等价电费"
     },
     "achievements_today": [
       {
         "icon": "❤️",
         "label": "今日心跳",
-        "value": "2 下"
+        "value": "4 下"
       },
       {
         "icon": "🔧",
         "label": "工作坊交付",
-        "value": "2 件活"
+        "value": "4 件活"
       },
       {
         "icon": "🌙",
-        "label": "凌晨还亮着灯",
-        "value": "2 次"
+        "label": "夜班时长",
+        "value": "1 小时"
       }
     ],
     "trophies": null
   },
   "heartbeats": [
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-03T16:03:36Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-03T16:03:00Z",
+      "duration_s": null,
+      "title": null
+    },
     {
       "agent": "泛音",
       "category": "造物",
@@ -1574,30 +1590,6 @@
       "category": "造物",
       "status": "done",
       "started_at": "2026-12-01T16:18:27Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-01T16:03:57Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-01T16:03:26Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-01T15:58:21Z",
       "duration_s": null,
       "title": null
     }
