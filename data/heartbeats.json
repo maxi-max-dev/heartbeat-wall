@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-09T11:38:19Z",
+  "generated_at": "2026-12-09T11:54:31Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -89,8 +89,8 @@
     }
   ],
   "stats": {
-    "beats_24h": 112,
-    "active_now": 1,
+    "beats_24h": 108,
+    "active_now": 0,
     "last_beat_at": "2026-12-09T11:34:30Z",
     "energy": {
       "source": "cc",
