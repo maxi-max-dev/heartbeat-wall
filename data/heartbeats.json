@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-09T16:13:06Z",
+  "generated_at": "2026-12-09T16:29:18Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -12,7 +12,7 @@
       "emoji": "🎼",
       "role": "总工程师",
       "category": "造物",
-      "last_beat_at": "2026-12-09T16:10:58Z",
+      "last_beat_at": "2026-12-09T16:18:13Z",
       "last_status": "done"
     },
     {
@@ -89,9 +89,9 @@
     }
   ],
   "stats": {
-    "beats_24h": 102,
+    "beats_24h": 101,
     "active_now": 1,
-    "last_beat_at": "2026-12-09T16:10:58Z",
+    "last_beat_at": "2026-12-09T16:18:13Z",
     "energy": {
       "source": "cc",
       "scope": "workshop",
@@ -137,12 +137,12 @@
       {
         "icon": "❤️",
         "label": "今日心跳",
-        "value": "5 下"
+        "value": "6 下"
       },
       {
         "icon": "🔧",
         "label": "工作坊交付",
-        "value": "5 件活"
+        "value": "6 件活"
       },
       {
         "icon": "🌙",
@@ -153,6 +153,14 @@
     "trophies": null
   },
   "heartbeats": [
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-09T16:18:13Z",
+      "duration_s": null,
+      "title": null
+    },
     {
       "agent": "泛音",
       "category": "造物",
