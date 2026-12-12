@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-12T12:14:15Z",
+  "generated_at": "2026-12-12T12:30:27Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -12,8 +12,8 @@
       "emoji": "🎼",
       "role": "总工程师",
       "category": "造物",
-      "last_beat_at": "2026-12-12T12:13:39Z",
-      "last_status": "done"
+      "last_beat_at": "2026-12-12T12:30:27Z",
+      "last_status": "running"
     },
     {
       "agent": "Jarvis",
@@ -89,26 +89,26 @@
     }
   ],
   "stats": {
-    "beats_24h": 154,
+    "beats_24h": 156,
     "active_now": 1,
-    "last_beat_at": "2026-12-12T12:13:39Z",
+    "last_beat_at": "2026-12-12T12:30:27Z",
     "energy": {
       "source": "cc",
       "scope": "workshop",
       "scope_note": "电表暂时只装在工作坊(泛音·Claude Code)一支，管家和外勤那几支的电还没接进来",
       "day_start": "2026-12-11T14:00:00Z",
-      "tokens_today": 191005368,
-      "fresh_today": 7812287,
-      "input_today": 164549,
-      "output_today": 659159,
-      "cache_creation_today": 6988579,
-      "cache_read_today": 183193081,
+      "tokens_today": 209019224,
+      "fresh_today": 8278109,
+      "input_today": 164757,
+      "output_today": 732190,
+      "cache_creation_today": 7381162,
+      "cache_read_today": 200741115,
       "sessions_today": 30,
       "by_resident": [
         {
           "agent": "泛音",
           "emoji": "🎼",
-          "tokens": 278295362,
+          "tokens": 297768748,
           "provider": "claude"
         },
         {
@@ -130,19 +130,19 @@
           "provider": "openclaw"
         }
       ],
-      "whole_house_tokens": 278295362,
+      "whole_house_tokens": 297768748,
       "scope_note_v2": "细分到各屋：泛音（工作坊，含它派出去的子代理）+管家/情报/外勤已接表，其余几间还没接上；跨模型 token 只是吞吐量，不等价电费"
     },
     "achievements_today": [
       {
         "icon": "❤️",
         "label": "今日心跳",
-        "value": "127 下"
+        "value": "134 下"
       },
       {
         "icon": "🔧",
         "label": "工作坊交付",
-        "value": "117 件活"
+        "value": "123 件活"
       },
       {
         "icon": "🗄️",
@@ -158,6 +158,62 @@
     "trophies": null
   },
   "heartbeats": [
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "running",
+      "started_at": "2026-12-12T12:30:27Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-12T12:29:56Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-12T12:29:24Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-12T12:24:42Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-12T12:19:43Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-12T12:18:29Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-12T12:16:55Z",
+      "duration_s": null,
+      "title": null
+    },
     {
       "agent": "泛音",
       "category": "造物",
@@ -3211,30 +3267,6 @@
       "category": "造物",
       "status": "done",
       "started_at": "2026-12-10T14:42:14Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-10T12:17:16Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-10T12:16:34Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-10T12:15:06Z",
       "duration_s": null,
       "title": null
     }
