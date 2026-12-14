@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-14T23:39:07Z",
+  "generated_at": "2026-12-14T23:55:27Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -12,7 +12,7 @@
       "emoji": "🎼",
       "role": "总工程师",
       "category": "造物",
-      "last_beat_at": "2026-12-14T23:39:05Z",
+      "last_beat_at": "2026-12-14T23:55:20Z",
       "last_status": "running"
     },
     {
@@ -89,26 +89,26 @@
     }
   ],
   "stats": {
-    "beats_24h": 237,
+    "beats_24h": 235,
     "active_now": 1,
-    "last_beat_at": "2026-12-14T23:39:05Z",
+    "last_beat_at": "2026-12-14T23:55:20Z",
     "energy": {
       "source": "cc",
       "scope": "workshop",
       "scope_note": "电表暂时只装在工作坊(泛音·Claude Code)一支，管家和外勤那几支的电还没接进来",
       "day_start": "2026-12-14T14:00:00Z",
-      "tokens_today": 77708336,
-      "fresh_today": 2317728,
-      "input_today": 740,
-      "output_today": 255541,
-      "cache_creation_today": 2061447,
-      "cache_read_today": 75390608,
-      "sessions_today": 13,
+      "tokens_today": 89275544,
+      "fresh_today": 2552424,
+      "input_today": 874,
+      "output_today": 294119,
+      "cache_creation_today": 2257431,
+      "cache_read_today": 86723120,
+      "sessions_today": 14,
       "by_resident": [
         {
           "agent": "泛音",
           "emoji": "🎼",
-          "tokens": 298107211,
+          "tokens": 309674419,
           "provider": "claude"
         },
         {
@@ -130,19 +130,19 @@
           "provider": "openclaw"
         }
       ],
-      "whole_house_tokens": 298107211,
+      "whole_house_tokens": 309674419,
       "scope_note_v2": "细分到各屋：泛音（工作坊，含它派出去的子代理）+管家/情报/外勤已接表，其余几间还没接上；跨模型 token 只是吞吐量，不等价电费"
     },
     "achievements_today": [
       {
         "icon": "❤️",
         "label": "今日心跳",
-        "value": "72 下"
+        "value": "75 下"
       },
       {
         "icon": "🔧",
         "label": "工作坊交付",
-        "value": "64 件活"
+        "value": "66 件活"
       },
       {
         "icon": "🗄️",
@@ -158,6 +158,30 @@
     "trophies": null
   },
   "heartbeats": [
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "running",
+      "started_at": "2026-12-14T23:55:20Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-14T23:55:00Z",
+      "duration_s": null,
+      "title": null
+    },
+    {
+      "agent": "泛音",
+      "category": "造物",
+      "status": "done",
+      "started_at": "2026-12-14T23:46:58Z",
+      "duration_s": null,
+      "title": null
+    },
     {
       "agent": "泛音",
       "category": "造物",
@@ -3331,30 +3355,6 @@
       "category": "造物",
       "status": "done",
       "started_at": "2026-12-13T05:39:31Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-13T05:39:30Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-13T05:39:24Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-13T05:39:21Z",
       "duration_s": null,
       "title": null
     }
