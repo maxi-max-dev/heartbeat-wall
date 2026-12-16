@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-16T21:15:57Z",
+  "generated_at": "2026-12-16T21:32:05Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -2526,22 +2526,6 @@
       "category": "备份",
       "status": "done",
       "started_at": "2026-12-14T21:41:17Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-14T21:28:39Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "泛音",
-      "category": "造物",
-      "status": "done",
-      "started_at": "2026-12-14T21:26:42Z",
       "duration_s": null,
       "title": null
     }
