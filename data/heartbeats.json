@@ -1,6 +1,6 @@
 {
   "v": 0,
-  "generated_at": "2026-12-19T21:24:24Z",
+  "generated_at": "2026-12-19T21:40:33Z",
   "home": {
     "id": "home",
     "name": "一屋硅基",
@@ -68,7 +68,7 @@
       "emoji": "🗄️",
       "role": "档案馆",
       "category": "备份",
-      "last_beat_at": "2026-12-18T22:17:38Z",
+      "last_beat_at": "2026-12-19T21:40:24Z",
       "last_status": "done"
     },
     {
@@ -89,9 +89,9 @@
     }
   ],
   "stats": {
-    "beats_24h": 160,
+    "beats_24h": 161,
     "active_now": 1,
-    "last_beat_at": "2026-12-19T21:08:05Z",
+    "last_beat_at": "2026-12-19T21:40:24Z",
     "energy": {
       "source": "cc",
       "scope": "workshop",
@@ -137,12 +137,17 @@
       {
         "icon": "❤️",
         "label": "今日心跳",
-        "value": "17 下"
+        "value": "18 下"
       },
       {
         "icon": "🔧",
         "label": "工作坊交付",
         "value": "12 件活"
+      },
+      {
+        "icon": "🗄️",
+        "label": "记忆归档",
+        "value": "1 次"
       },
       {
         "icon": "🌙",
@@ -153,6 +158,14 @@
     "trophies": null
   },
   "heartbeats": [
+    {
+      "agent": "备份员",
+      "category": "备份",
+      "status": "done",
+      "started_at": "2026-12-19T21:40:24Z",
+      "duration_s": null,
+      "title": null
+    },
     {
       "agent": "泛音",
       "category": "造物",
@@ -3246,22 +3259,6 @@
       "category": "备份",
       "status": "done",
       "started_at": "2026-12-17T22:19:27Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "备份员",
-      "category": "备份",
-      "status": "done",
-      "started_at": "2026-12-17T21:40:12Z",
-      "duration_s": null,
-      "title": null
-    },
-    {
-      "agent": "备份员",
-      "category": "备份",
-      "status": "done",
-      "started_at": "2026-12-17T21:37:45Z",
       "duration_s": null,
       "title": null
     }
